@@ -236,12 +236,3 @@ node server.js
 ## 11. Conclusion
 
 Full Stack Development combines front-end, back-end and database technologies to develop complete web applications. Its structured architecture helps developers build interactive, responsive, secure and efficient applications. Learning these tools and techniques provides a strong foundation for modern web development.
-
-## 12. References
-
-- https://developer.mozilla.org/
-- https://react.dev/
-- https://nodejs.org/
-- https://expressjs.com/
-- https://www.mongodb.com/
-- https://git-scm.com/
