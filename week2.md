@@ -1,380 +1,211 @@
-Study of Web Development Frameworks: Node.js, Express.js, Angular, and React.js
-1. Introduction
-Web development involves creating dynamic, interactive, and user-friendly web applications. Modern web applications use different technologies and frameworks to develop frontend and backend functionality.
+# Study and Installation of Node.js, Express.js, Angular and React.js
 
-The following technologies are widely used in web application development:
+## 3. Introduction
 
-Node.js: A JavaScript runtime environment used for server-side development.
+Full-stack development is the process of developing both frontend and backend parts of a web application. It involves designing user interfaces, handling server-side operations, managing databases and connecting different components.
 
-Express.js: A lightweight backend framework built on Node.js.
+The following technologies are commonly used in full-stack development:
 
-Angular: A frontend framework developed by Google for building dynamic web applications.
+## 4. Study of Technologies
 
-React.js: A JavaScript library developed by Meta for creating interactive user interfaces.
+### 4.1 Node.js
 
-The objective of this study is to understand these technologies, their features, installation procedures, and how to use them together in a single application.
+**Definition:** Node.js is an open-source, cross-platform JavaScript runtime environment that allows JavaScript to execute outside a web browser.
 
-2. Study of Technologies
-2.1 Node.js
-Collection of Nodejs Logo PNG. | PlusPNG
- 
-Node.js is an open-source, cross-platform JavaScript runtime environment that allows developers to execute JavaScript outside the browser.
+**Features:**
+- Fast execution using the V8 engine.
+- Asynchronous and non-blocking operations.
+- Event-driven architecture.
+- Cross-platform support.
+- Open-source environment.
 
-Features:
+**Applications:**
+- Backend development.
+- Server-side programming.
+- REST API development.
+- Real-time applications.
 
-Uses JavaScript for backend development.
+### 4.2 Express.js
 
-Supports asynchronous programming.
+**Definition:** Express.js is a lightweight web application framework built on Node.js. It is used to develop web servers and REST APIs.
 
-Provides high performance.
+**Features:**
+- Simple and flexible framework.
+- Middleware support.
+- Routing functionality.
+- Easy HTTP request handling.
+- Supports API development.
 
-Uses the npm package manager.
+**Applications:**
+- Web server development.
+- REST API creation.
+- Backend application development.
+- Database connectivity.
 
-Suitable for scalable web applications.
+### 4.3 Angular
 
-Installation:
+**Definition:** Angular is an open-source frontend web application framework developed and maintained by Google. It is used to build dynamic and single-page applications.
 
-Visit the official website: Node.js official website.
+**Features:**
+- Component-based architecture.
+- Two-way data binding.
+- Dependency injection.
+- TypeScript support.
+- Built-in routing.
 
-Download the LTS version.
+**Applications:**
+- Single-page applications.
+- Enterprise web applications.
+- Dynamic websites.
+- Dashboard development.
 
-Install Node.js on your system.
+### 4.4 React.js
 
-Open Command Prompt or Terminal.
+**Definition:** React.js is an open-source JavaScript library developed by Meta for building interactive and reusable user interfaces.
 
-Verify installation:
+**Features:**
+- Component-based architecture.
+- Virtual DOM.
+- Reusable components.
+- One-way data flow.
+- Efficient user interface updates.
 
+**Applications:**
+- Interactive websites.
+- E-commerce applications.
+- Social media interfaces.
+- Single-page applications.
 
-bash
+## 5. Installation Procedures
+
+### 5.1 Installation of Node.js
+
+1. Visit https://nodejs.org/
+2. Download the LTS version for Windows.
+3. Run the installer and complete the installation.
+4. Open the VS Code terminal.
+5. Verify the installation:
+
+```bash
 node -v
 npm -v
-2.2 Express.js
-[NodeJS] 서버를 쉽게 만들 수 있는 프레임워크 Express | HyeGyeong's Blog
- 
-Express.js is a lightweight web application framework used with Node.js. It simplifies backend development and helps create APIs and server-side applications.
+```
 
-Features:
+### 5.2 Installation of Express.js
 
-Easy routing management.
+1. Create a folder named `ExpressProject`.
+2. Open the folder in VS Code.
+3. Initialize the project:
 
-Middleware support.
-
-REST API development.
-
-Simple request and response handling.
-
-Integration with databases.
-
-Installation:
-
-
-bash
-mkdir my-application
-cd my-application
+```bash
 npm init -y
+```
+
+4. Install Express.js:
+
+```bash
 npm install express
-Create a file named server.js:
+```
 
+5. Create an `app.js` file and add the following code:
 
-javascript
+```javascript
 const express = require('express');
-
 const app = express();
 
 app.get('/', (req, res) => {
-    res.send('Welcome to Express.js!');
+    res.send('Welcome to Express.js');
 });
 
 app.listen(3000, () => {
     console.log('Server running on port 3000');
 });
-Run the application:
+```
 
+6. Run the application:
 
-bash
-node server.js
-Open http://localhost:3000 in your browser.
+```bash
+node app.js
+```
 
-2.3 Angular
-Performance Optimization In Angular
- 
-Angular is a TypeScript-based frontend framework developed by Google. It is used to build single-page applications (SPA) and enterprise-level web applications.
+7. Open `http://localhost:3000` in the browser.
 
-Features:
+### 5.3 Installation of Angular
 
-Component-based architecture.
+1. Open the VS Code terminal.
+2. Install Angular CLI:
 
-Two-way data binding.
-
-Dependency injection.
-
-Routing support.
-
-TypeScript integration.
-
-Built-in form handling.
-
-Installation:
-
-First, install Angular CLI:
-
-
-bash
+```bash
 npm install -g @angular/cli
-Create a new Angular application:
+```
 
+3. Create a new Angular project:
 
-bash
-ng new angular-app
-Navigate to the project:
+```bash
+ng new my-angular-app
+```
 
+4. Navigate to the project folder:
 
-bash
-cd angular-app
-Run the application:
+```bash
+cd my-angular-app
+```
 
+5. Start the application:
 
-bash
+```bash
 ng serve --open
-The application will run at http://localhost:4200.
+```
 
-Official website: Angular documentation.
+6. Open `http://localhost:4200` in the browser.
 
-2.4 React.js
-William Candillon Mix!
- 
-React.js is an open-source JavaScript library developed by Meta. It is mainly used to build reusable and interactive user interface components.
+### 5.4 Installation of React.js
 
-Features:
+1. Open the VS Code terminal.
+2. Create a React project using Vite:
 
-Component-based development.
+```bash
+npm create vite@latest my-react-app -- --template react
+```
 
-Virtual DOM.
+3. Navigate to the project folder:
 
-Reusable UI components.
+```bash
+cd my-react-app
+```
 
-One-way data flow.
+4. Install dependencies:
 
-Large developer community.
-
-Easy integration with backend APIs.
-
-Installation:
-
-Create a React application using Vite:
-
-
-bash
-npm create vite@latest react-app -- --template react
-Navigate to the project:
-
-
-bash
-cd react-app
+```bash
 npm install
-Run the application:
+```
 
+5. Start the application:
 
-bash
+```bash
 npm run dev
-The application will run at http://localhost:5173.
+```
 
-Official website: React documentation.
+6. Open the local URL displayed in the terminal, usually `http://localhost:5173`.
 
-3. Installation of All Technologies in One Application
-Node.js, Express.js, Angular, and React.js can be used in a single project architecture.
+## 6. Comparison of Technologies
 
-Application architecture:
+| Technology | Type | Purpose |
+|---|---|---|
+| Node.js | Runtime Environment | Backend execution |
+| Express.js | Web Framework | Server and API development |
+| Angular | Frontend Framework | Web application development |
+| React.js | JavaScript Library | User interface development |
 
-Frontend applications
+## 7. Applications of Full Stack Technologies
 
-Arasan Kathiravan
- 
-Angular
+- E-commerce websites.
+- Online learning platforms.
+- Social networking applications.
+- Banking applications.
+- Real-time chat applications.
+- Content management systems.
 
-Port 4200
+## 8. Result
 
-React Logo, Interactive, JavaScript, Web Development, Library PNG
- 
-React.js
-
-Port 5173
-
-HTTP requests / REST API
-
-Building Web Applications with Express.js: A Comprehensive Guide | by Shahzaib Khan | Medium
- 
-Express.js Backend API
-
-Port 3000
-
-Dzone India - Best Software and Web Development Company in Jaipur
- 
-Node.js Runtime Environment
-
-Step 1: Install Node.js
-Download and install Node.js from the official website.
-
-Verify the installation:
-
-
-bash
-node -v
-npm -v
-Step 2: Create the Main Project Folder
-
-bash
-mkdir fullstack-project
-cd fullstack-project
-Step 3: Create the Express.js Backend
-
-bash
-mkdir backend
-cd backend
-npm init -y
-npm install express cors
-Create server.js:
-
-
-javascript
-const express = require('express');
-const cors = require('cors');
-
-const app = express();
-
-app.use(cors());
-app.use(express.json());
-
-app.get('/api/message', (req, res) => {
-    res.json({
-        message: 'Welcome to Full Stack Application!'
-    });
-});
-
-app.listen(3000, () => {
-    console.log('Backend running on port 3000');
-});
-Start the backend:
-
-
-bash
-node server.js
-Step 4: Create the Angular Application
-Open another terminal in the main project folder.
-
-
-bash
-ng new frontend-angular
-cd frontend-angular
-ng serve
-The Angular application will be available at:
-
-http://localhost:4200
-
-Step 5: Create the React Application
-Open another terminal in the main project folder.
-
-
-bash
-npm create vite@latest frontend-react -- --template react
-cd frontend-react
-npm install
-npm run dev
-The React application will be available at:
-
-http://localhost:5173
-
-Step 6: Connect Frontend Applications to Backend
-In Angular, use the HTTP client to access the Express API.
-
-Example:
-
-
-typescript
-this.http.get<any>(
-  'http://localhost:3000/api/message'
-).subscribe(data => {
-  console.log(data.message);
-});
-In React, use the fetch API:
-
-
-javascript
-fetch('http://localhost:3000/api/message')
-  .then(response => response.json())
-  .then(data => console.log(data.message));
-Both Angular and React can communicate with the same Express backend.
-
-4. Project Folder Structure
-
-text
-fullstack-project/
-│
-├── backend/
-│   ├── node_modules/
-│   ├── package.json
-│   └── server.js
-│
-├── frontend-angular/
-│   ├── src/
-│   ├── angular.json
-│   └── package.json
-│
-└── frontend-react/
-    ├── src/
-    ├── public/
-    └── package.json
-5. Difference Between Technologies
-Technology
-
-Purpose
-
-Type
-
-Node.js
-
-Runs JavaScript on the server
-
-Runtime
-
-Express.js
-
-Creates backend APIs
-
-Framework
-
-Angular
-
-Builds frontend applications
-
-Framework
-
-React.js
-
-Builds interactive user interfaces
-
-Library
-
-6. Advantages of Using These Technologies
-JavaScript can be used across frontend and backend development.
-
-Faster application development.
-
-Reusable components and modules.
-
-Easy REST API integration.
-
-Scalable application architecture.
-
-Large community support and availability of packages.
-
-Suitable for modern full-stack web applications.
-
-7. Conclusion
-This study provides an understanding of Node.js, Express.js, Angular, and React.js and their installation procedures. Node.js provides the runtime environment, Express.js handles backend API development, Angular provides a structured frontend framework, and React.js supports reusable and interactive user interfaces.
-
-All four technologies can be installed and configured within a single project folder. Angular and React can operate as separate frontend applications while sharing the same Node.js and Express.js backend.
-
-The overall study helps in understanding full-stack web development and building modern, scalable web applications.
-
-
+Thus, Node.js, Express.js, Angular and React.js were studied successfully. Their features, applications and installation procedures were understood. The technologies were used to understand the basic requirements of full-stack web development.
