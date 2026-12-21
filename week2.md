@@ -1,14 +1,14 @@
 # Study and Installation of Node.js, Express.js, Angular and React.js
 
-## 3. Introduction
+## 1. Introduction
 
 Full-stack development is the process of developing both frontend and backend parts of a web application. It involves designing user interfaces, handling server-side operations, managing databases and connecting different components.
 
 The following technologies are commonly used in full-stack development:
 
-## 4. Study of Technologies
+## 2. Study of Technologies
 
-### 4.1 Node.js
+### 2.1 Node.js
 
 **Definition:** Node.js is an open-source, cross-platform JavaScript runtime environment that allows JavaScript to execute outside a web browser.
 
@@ -25,7 +25,7 @@ The following technologies are commonly used in full-stack development:
 - REST API development.
 - Real-time applications.
 
-### 4.2 Express.js
+### 2.2 Express.js
 
 **Definition:** Express.js is a lightweight web application framework built on Node.js. It is used to develop web servers and REST APIs.
 
@@ -42,7 +42,7 @@ The following technologies are commonly used in full-stack development:
 - Backend application development.
 - Database connectivity.
 
-### 4.3 Angular
+### 2.3 Angular
 
 **Definition:** Angular is an open-source frontend web application framework developed and maintained by Google. It is used to build dynamic and single-page applications.
 
@@ -59,7 +59,7 @@ The following technologies are commonly used in full-stack development:
 - Dynamic websites.
 - Dashboard development.
 
-### 4.4 React.js
+### 2.4 React.js
 
 **Definition:** React.js is an open-source JavaScript library developed by Meta for building interactive and reusable user interfaces.
 
@@ -76,9 +76,9 @@ The following technologies are commonly used in full-stack development:
 - Social media interfaces.
 - Single-page applications.
 
-## 5. Installation Procedures
+## 3. Installation Procedures
 
-### 5.1 Installation of Node.js
+### 3.1 Installation of Node.js
 
 1. Visit https://nodejs.org/
 2. Download the LTS version for Windows.
@@ -91,7 +91,7 @@ node -v
 npm -v
 ```
 
-### 5.2 Installation of Express.js
+### 3.2 Installation of Express.js
 
 1. Create a folder named `ExpressProject`.
 2. Open the folder in VS Code.
@@ -130,7 +130,7 @@ node app.js
 
 7. Open `http://localhost:3000` in the browser.
 
-### 5.3 Installation of Angular
+### 3.3 Installation of Angular
 
 1. Open the VS Code terminal.
 2. Install Angular CLI:
@@ -159,7 +159,7 @@ ng serve --open
 
 6. Open `http://localhost:4200` in the browser.
 
-### 5.4 Installation of React.js
+### 3.4 Installation of React.js
 
 1. Open the VS Code terminal.
 2. Create a React project using Vite:
@@ -188,7 +188,7 @@ npm run dev
 
 6. Open the local URL displayed in the terminal, usually `http://localhost:5173`.
 
-## 6. Comparison of Technologies
+## 4. Comparison of Technologies
 
 | Technology | Type | Purpose |
 |---|---|---|
@@ -197,7 +197,7 @@ npm run dev
 | Angular | Frontend Framework | Web application development |
 | React.js | JavaScript Library | User interface development |
 
-## 7. Applications of Full Stack Technologies
+## 5. Applications of Full Stack Technologies
 
 - E-commerce websites.
 - Online learning platforms.
@@ -206,6 +206,6 @@ npm run dev
 - Real-time chat applications.
 - Content management systems.
 
-## 8. Result
+## 6. Result
 
 Thus, Node.js, Express.js, Angular and React.js were studied successfully. Their features, applications and installation procedures were understood. The technologies were used to understand the basic requirements of full-stack web development.
